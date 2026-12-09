@@ -1,0 +1,8 @@
+{
+  "name": "launch-flow-demo",
+  "version": "1.0.0",
+  "description": "Demo: a retry-safe payment -> access -> CRM -> alert automation, tested against launch-day failure cases.",
+  "type": "module",
+  "scripts": { "test": "node --test", "demo": "node src/demo.js" },
+  "license": "MIT"
+}
